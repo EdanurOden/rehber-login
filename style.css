@@ -1,0 +1,113 @@
+* {
+    box-sizing: border-box;
+    font-family: 'Segoe UI', Tahoma, sans-serif;
+}
+
+body {/*kartın arkası*/
+    margin: 0;
+    background: linear-gradient(120deg, #9bd7d7, #f1f8ff);
+    height: 100vh;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+.login-container {
+    width: 900px;
+    height: 480px;
+    background: #fff;
+    display: flex;/*hizalama*/
+    border-radius: 14px;
+    overflow: hidden; /*taşan içeriği gizledi*/
+    box-shadow: 0 20px 40px rgba(0,0,0,0.15);
+}
+
+/* SOL */
+.login-left {
+    width: 45%;
+    background: linear-gradient(160deg, #00b4db, #063545);
+    color: #fff;
+    padding: 50px 40px;
+    display: flex;
+    flex-direction: column;/*dikey hizalama*/
+    justify-content: center;
+}
+
+.login-left h1 {/*antalya*/
+    font-size: 42px;
+    margin: 0;
+}
+
+.login-left h2 { /*gezi rehberi*/
+    font-size: 28px;
+    margin: 5px 0 20px;
+    font-weight: 300;
+}
+
+.login-left p {/*akdenizin incisini keşfet*/
+    font-size: 16px;
+    line-height: 1.6;
+    opacity: 0.95;
+}
+
+/* SAĞ */
+.login-right {
+    width: 55%;
+    padding: 60px;
+}
+
+.login-right h2 {/*sisteme giriş*/
+    margin-bottom: 10px;
+}
+
+.desc { /*Hesabınızla giriş yaparak veya kayıt olarak Antalya Gezi Rehberi’ni keşfetmeye başlayın.*/
+    font-size: 14px;
+    color: #666;
+    margin-bottom: 30px;
+}
+
+form input {/*E-posta/şifre inputu*/
+    width: 100%;/*input bulunduğu alanın tamamını kaplar*/
+    padding: 14px;/*iç boşluk*/
+    margin-bottom: 20px;/*alt boşluk*/
+    border-radius: 8px;
+    border: 1px solid #c6ddf0;
+    font-size: 15px;
+}
+
+form input:focus {/*inputa tıklayınca*/
+    outline: none;
+    border-color: #00b4db;
+    box-shadow: 0 0 0 2px rgba(80, 208, 237, 0.2);
+}
+
+form button {
+    width: 100%;
+    padding: 14px;
+    background-color: #00b4db;
+    color: #fff;
+    border: none;
+    border-radius: 8px;
+    font-size: 16px;
+    cursor: pointer;/*imleçten el simgesine dönüş*/
+}
+
+form button:hover { /*giriş yap üzerine geldiğinde yeşil*/
+    background-color: #00b038;
+}
+
+.extra {
+    display: flex;/*kelimeler yatay*/
+    justify-content: space-between;/*linkler sağa sola*/
+    margin-top: 20px;/*üstten boşluk*/
+}
+
+.extra a {
+    font-size: 13px;
+    color: #0083b0;
+    text-decoration: none;/*alt çizgi yok*/
+}
+
+.extra a:hover {
+    text-decoration: underline;/*linkin üzerine gelince alt çizgi*/
+}
